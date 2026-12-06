@@ -6,7 +6,7 @@ import Quickshell.Io
 import QtQuick
 
 /**
- * Live Claude Code sessions, fed by the hooks in ai_alert.py through a state file.
+ * Live Claude Code, Copilot CLI and Hermes Agent sessions, fed by the hooks in ai_alert.py through a state file.
  */
 Singleton {
     id: root
